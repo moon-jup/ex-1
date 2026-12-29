@@ -57,7 +57,7 @@ public class Robot extends TimedRobot {
 
     @Override
     public void teleopInit() {
-        elevator.raise();
+
     }
 
     @Override
@@ -67,7 +67,7 @@ public class Robot extends TimedRobot {
 
     @Override
     public void teleopExit() {
-        elevator.lower();
+
     }
 
     @Override
